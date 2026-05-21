@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157511685693",
+    "project_id": "eventeaseproject-29776",
+    "storage_bucket": "eventeaseproject-29776.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157511685693:android:ead77e5a2fabd1371ffc54",
+        "android_client_info": {
+          "package_name": "com.android.eventeaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5NwuXshPXr3Q7chgLBsxeM4uZhvwfIx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
